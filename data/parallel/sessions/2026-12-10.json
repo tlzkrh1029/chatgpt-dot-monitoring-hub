@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 3,
+  "kind": "session",
+  "date": "2026-12-10",
+  "timezone": "Asia/Seoul",
+  "window": {
+    "start": "2026-12-09T23:00:00Z",
+    "end": "2026-12-10T07:00:00Z"
+  },
+  "intervalMinutes": 15,
+  "generatedAt": "2026-12-09T23:26:09Z",
+  "final": false,
+  "series": [
+    {
+      "id": "kospi",
+      "panel": "indices",
+      "label": "코스피",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 5328.41,
+        "label": "12/8 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "^KS11"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:25:56Z",
+      "points": []
+    },
+    {
+      "id": "nikkei",
+      "panel": "indices",
+      "label": "니케이225",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 60012.33,
+        "label": "12/8 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "^N225"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:25:57Z",
+      "points": []
+    },
+    {
+      "id": "taiex",
+      "panel": "indices",
+      "label": "대만 가권",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 38976.81,
+        "label": "12/8 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "^TWII"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:25:58Z",
+      "points": []
+    },
+    {
+      "id": "hsi",
+      "panel": "indices",
+      "label": "항셍",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 22552.78,
+        "label": "12/8 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "^HSI"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:25:59Z",
+      "points": []
+    },
+    {
+      "id": "nq",
+      "panel": "indices",
+      "label": "나스닥100 선물",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 27016,
+        "label": "08:00 KST 시가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "NQ=F"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:26:01Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 27016, 0],
+        ["2026-12-09T23:15:00Z", 26976.75, -0.145],
+        ["2026-12-09T23:15:58Z", 26964.75, -0.19]
+      ]
+    },
+    {
+      "id": "skhynix",
+      "panel": "ai",
+      "label": "SK하이닉스",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 1229000,
+        "label": "12/9 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "000660.KS"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:26:01Z",
+      "points": []
+    },
+    {
+      "id": "samsung",
+      "panel": "ai",
+      "label": "삼성전자",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 182400,
+        "label": "12/9 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "005930.KS"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:26:02Z",
+      "points": []
+    },
+    {
+      "id": "tsmc",
+      "panel": "ai",
+      "label": "TSMC",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 2120,
+        "label": "12/9 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "2330.TW"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:26:04Z",
+      "points": []
+    },
+    {
+      "id": "softbank",
+      "panel": "ai",
+      "label": "소프트뱅크",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 3300,
+        "label": "12/9 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "9984.T"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:26:05Z",
+      "points": []
+    },
+    {
+      "id": "advantest",
+      "panel": "ai",
+      "label": "어드반테스트",
+      "basis": "prevClose",
+      "baseline": {
+        "value": 26760,
+        "label": "12/9 종가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "6857.T"
+      },
+      "status": "missing",
+      "note": "자료 없음(휴장 또는 개장 전)",
+      "fetchedAt": "2026-12-09T23:26:06Z",
+      "points": []
+    },
+    {
+      "id": "btc",
+      "panel": "crypto",
+      "label": "BTC",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 50368.99,
+        "label": "08:00 KST"
+      },
+      "source": {
+        "provider": "coinmetrics",
+        "symbol": "btc"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:25:56Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 50368.99, 0],
+        ["2026-12-09T23:15:00Z", 50237.64, -0.261],
+        ["2026-12-09T23:25:00Z", 50342.63, -0.052]
+      ]
+    },
+    {
+      "id": "eth",
+      "panel": "crypto",
+      "label": "ETH",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 1509.46,
+        "label": "08:00 KST"
+      },
+      "source": {
+        "provider": "coinmetrics",
+        "symbol": "eth"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:25:56Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 1509.46, 0],
+        ["2026-12-09T23:15:00Z", 1505.93, -0.234],
+        ["2026-12-09T23:25:00Z", 1508.2, -0.083]
+      ]
+    },
+    {
+      "id": "hype",
+      "panel": "crypto",
+      "label": "HYPE",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 64.07,
+        "label": "08:00 KST"
+      },
+      "source": {
+        "provider": "coinmetrics",
+        "symbol": "hype"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:25:56Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 64.07, 0],
+        ["2026-12-09T23:15:00Z", 63.94, -0.203],
+        ["2026-12-09T23:25:00Z", 63.93, -0.219]
+      ]
+    },
+    {
+      "id": "zec",
+      "panel": "crypto",
+      "label": "ZEC",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 773.8883362,
+        "label": "08:00 KST"
+      },
+      "source": {
+        "provider": "coinmetrics",
+        "symbol": "zec"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:25:56Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 773.8883362, 0],
+        ["2026-12-09T23:15:00Z", 769.79, -0.53],
+        ["2026-12-09T23:25:00Z", 772.3382908, -0.2]
+      ]
+    },
+    {
+      "id": "xmr",
+      "panel": "crypto",
+      "label": "XMR",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 355.3446924,
+        "label": "08:00 KST"
+      },
+      "source": {
+        "provider": "coinmetrics",
+        "symbol": "xmr"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:25:56Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 355.3446924, 0],
+        ["2026-12-09T23:15:00Z", 356.6024995, 0.354],
+        ["2026-12-09T23:25:00Z", 356.131682, 0.221]
+      ]
+    },
+    {
+      "id": "dxy",
+      "panel": "fx",
+      "label": "달러지수",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 104.578,
+        "label": "08:00 KST"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "DX-Y.NYB"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:26:07Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 104.578, 0],
+        ["2026-12-09T23:04:59Z", 104.583, 0.005]
+      ]
+    },
+    {
+      "id": "usdkrw",
+      "panel": "fx",
+      "label": "달러/원",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 1317.94,
+        "label": "08:00 KST"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "KRW=X"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:26:08Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 1317.94, 0],
+        ["2026-12-09T23:15:00Z", 1317.78, -0.012],
+        ["2026-12-09T23:25:55Z", 1317.73, -0.016],
+        ["2026-12-09T23:26:06Z", 1317.73, -0.016]
+      ]
+    },
+    {
+      "id": "usdjpy",
+      "panel": "fx",
+      "label": "달러/엔",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 161.011,
+        "label": "08:00 KST"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "JPY=X"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:26:08Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 161.011, 0],
+        ["2026-12-09T23:15:00Z", 161.067, 0.035],
+        ["2026-12-09T23:25:55Z", 161.06, 0.03],
+        ["2026-12-09T23:26:06Z", 161.075, 0.04]
+      ]
+    },
+    {
+      "id": "gold",
+      "panel": "fx",
+      "label": "금 선물",
+      "basis": "windowStart",
+      "baseline": {
+        "value": 3861.9,
+        "label": "08:00 KST 시가"
+      },
+      "source": {
+        "provider": "yahoo",
+        "symbol": "GC=F"
+      },
+      "status": "ok",
+      "note": "",
+      "fetchedAt": "2026-12-09T23:26:09Z",
+      "points": [
+        ["2026-12-09T23:00:00Z", 3861.9, 0],
+        ["2026-12-09T23:15:00Z", 3842.2, -0.51],
+        ["2026-12-09T23:16:05Z", 3843, -0.489]
+      ]
+    }
+  ],
+  "providers": [
+    {
+      "id": "yahoo",
+      "label": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/",
+      "note": "15분봉 · 개인 비상업 열람용 · 거래소별 지연 가능"
+    },
+    {
+      "id": "coinmetrics",
+      "label": "Coin Metrics Community",
+      "url": "https://coinmetrics.io/community-network-data/",
+      "license": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "note": "ReferenceRateUSD 1분 기준가격의 15분 시각 표본"
+    }
+  ]
+}
