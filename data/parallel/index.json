@@ -1,14 +1,14 @@
 {
   "schemaVersion": 3,
   "kind": "index",
-  "updatedAt": "2026-12-25T03:00:03Z",
+  "updatedAt": "2026-12-25T05:42:15Z",
   "sessions": [
     {
       "date": "2026-12-25",
       "title": null,
       "final": false,
       "seriesWithData": 10,
-      "updatedAt": "2026-12-25T03:00:03Z",
+      "updatedAt": "2026-12-25T05:42:15Z",
       "hasNotes": false
     },
     {
